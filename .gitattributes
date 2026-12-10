@@ -1,1 +1,2 @@
 ILBoss-FrostMoon-1.9.0.zip filter=lfs diff=lfs merge=lfs -text
+ILBoss-FrostMoon-1.10.0.zip filter=lfs diff=lfs merge=lfs -text
