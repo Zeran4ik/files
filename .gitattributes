@@ -11,3 +11,4 @@ ILBoss-FrostMoon-1.10.8.zip filter=lfs diff=lfs merge=lfs -text
 ILBoss-FrostMoon-1.10.9.zip filter=lfs diff=lfs merge=lfs -text
 ILBoss-FrostMoon-1.10.10.zip filter=lfs diff=lfs merge=lfs -text
 ILBoss-FrostMoon-1.10.11.zip filter=lfs diff=lfs merge=lfs -text
+ILBoss-FrostMoon-1.10.12.zip filter=lfs diff=lfs merge=lfs -text
